@@ -483,4 +483,5 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>false</previewable>
 </form>

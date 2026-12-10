@@ -299,4 +299,5 @@
       </section>
    </sections>
    <datasources/>
+   <previewable>false</previewable>
 </form>
